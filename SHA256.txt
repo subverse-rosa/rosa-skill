@@ -1,1 +1,1 @@
-8b9ffc3dbdf3fcf62c4c87aa4c90f884ea05f3dd1cf994da4cd5fe7943d636dd  rosa-skill-v1.9.25-r18-package.zip
+a2c8bfa60b07de4ba44176d7d87f2efe0fea3bfce14f04da5f061b0ec895dc4e  rosa-skill-v1.9.25-r19-package.zip
